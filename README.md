@@ -18,3 +18,4 @@ Operaciones Cloud Jr o programa semillero.
 ### Día 1 · 2026-12-13
 - Cuentas: GitHub y AWS Skill Builder
 - Linux: pwd, ls, cd, mkdir, touch, cat, cp, mv, rm
+dia 2:primer commit con git
